@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Birthday Letter for My Bro</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
+background:linear-gradient(135deg,#f6eee3,#e8d8c5);font-family:Georgia,"Noto Serif Myanmar",serif;color:#574638}
+.wrap{width:min(100%,440px);text-align:center}
+.kicker{letter-spacing:3px;font:12px Arial,sans-serif;color:#98785d;margin-bottom:18px}
+.envelope{position:relative;width:100%;height:245px;margin:0 auto 22px;cursor:pointer;filter:drop-shadow(0 14px 16px #8c705533);border:0;background:transparent;padding:0}
+.env-back{position:absolute;inset:0;background:#d8b995;border-radius:8px}
+.env-front{position:absolute;inset:0;background:#ead5b9;clip-path:polygon(0 100%,0 0,50% 58%,100% 0,100% 100%);border-radius:8px}
+.flap{position:absolute;inset:0;background:#e4c8a5;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .65s;z-index:3}
+.seal{position:absolute;z-index:4;left:50%;top:48%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#a64c48;color:#f8e9d5;font-size:27px;box-shadow:0 3px 7px #74413b66;transition:.3s}
+.envelope.open .flap{transform:rotateX(180deg);z-index:0}
+.envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.6)}
+.hint{font:14px Arial,sans-serif;color:#8b725d;margin:8px 0 20px}
+.letter{display:none;text-align:left;background:#fffaf2;border:1px solid #e5d4bf;border-radius:12px;padding:25px 22px;line-height:1.85;box-shadow:0 10px 30px #8c705522;white-space:pre-line}
+.letter.show{display:block;animation:rise .6s ease}
+h1{font-size:23px;text-align:center;color:#9d6654;margin:0 0 18px}
+.signature{text-align:center;color:#a4775e;font-style:italic;margin-top:18px}
+@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.small{font:12px Arial,sans-serif;color:#9a806a;margin-top:20px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="kicker">A LITTLE SURPRISE FOR YOU</div>
+  <button class="envelope" id="env" aria-label="Open birthday letter">
+    <div class="env-back"></div><div class="flap"></div><div class="env-front"></div>
+    <div class="seal">♥</div>
+  </button>
+  <div class="hint" id="hint">💌 စာအိတ်လေးကို နှိပ်ပြီး ဖွင့်ကြည့်ပါ</div>
+  <section class="letter" id="letter">
+    <h1>Happy Birthday, Bro! 🎂❤️</h1>
+    Happy Birthday ပါကွာ Bro ရေ! 🎂❤️
+
+    ဒီနေ့လို မင်းအတွက် အရေးကြီးတဲ့နေ့လေးမှာ အတူတူရှိပြီး ပျော်ပေးချင်ခဲ့ပေမဲ့ အကြောင်းအမျိုးမျိုးကြောင့် မလာနိုင်ခဲ့တဲ့အတွက် တကယ်တောင်းပန်ပါတယ်ကွာ။ မင်းရဲ့အထူးနေ့လေးမှာ အနားမှာမရှိပေးနိုင်တာ စိတ်မကောင်းပါဘူး။
+
+    ဒီမွေးနေ့ကစပြီး ဘဝမှာ လိုချင်တာမှန်သမျှ ရရှိနိုင်ပါစေ။ ရည်မှန်းချက်တွေ အောင်မြင်ပြီး အခက်အခဲတွေကိုလည်း အကောင်းဆုံးကျော်ဖြတ်နိုင်ပါစေ။ စိတ်ချမ်းသာ ကိုယ်ကျန်းမာနဲ့ အမြဲပျော်ရွှင်နေနိုင်ပါစေကွာ။
+
+    ဒီနေ့မှာ အတူမရှိပေးနိုင်ပေမဲ့ မင်းအတွက် ဆုတောင်းပေးနေတယ်ဆိုတာ မမေ့နဲ့။ နောက်တစ်ခါကျရင် အတူတူပျော်ကြမယ်ကွာ။
+
+    Happy Birthday once again, Bro! Stay strong and keep shining! 🥳❤️
+    <div class="signature">With best wishes, Your Friend ❤️</div>
+  </section>
+  <div class="small">Made with warm wishes 💌</div>
+</main>
+<script>
+const env=document.getElementById('env'), letter=document.getElementById('letter'), hint=document.getElementById('hint');
+env.addEventListener('click',()=>{env.classList.add('open');letter.classList.add('show');hint.textContent='❤️ မင်းအတွက် မွေးနေ့ဆုတောင်းစာလေး';});
+</script>
+</body>
+</html>
